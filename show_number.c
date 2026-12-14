@@ -1,3 +1,10 @@
+/*
+** EPITECH PROJECT, 2026
+** phoenix
+** File description:
+** show_number
+*/
+
 #include <unistd.h>
 
 void my_putchar(char c)
