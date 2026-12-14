@@ -5,12 +5,7 @@
 ** show_number
 */
 
-#include <unistd.h>
-
-void my_putchar(char c)
-{
-    write(1, &c, 1);
-}
+void my_putchar(char c);
 
 int show_number(int nb)
 {
@@ -23,11 +18,5 @@ int show_number(int nb)
     if (n >= 10)
         show_number(n / 10);
     my_putchar(n % 10 + '0');
-    return (0);
-}
-
-int main(void)
-{
-    show_number(42);
     return (0);
 }
